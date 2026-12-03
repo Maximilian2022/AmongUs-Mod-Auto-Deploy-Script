@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T06:42:24Z",
+  "updatedAt": "2026-12-03T06:45:11Z",
   "amongUs": {
     "latest": {
       "major": "v19",
       "gameVer": "2026.9.29",
-      "manifestId": "990035194164819049",
-      "buildId": "25134893",
+      "manifestId": "689509847792777216",
+      "buildId": "26576233",
       "releaseDate": "2026-09-29",
       "nosGeneration": "110",
       "notes": "The Influencer update / Among Us v19.0.0"
@@ -90,7 +90,7 @@
       "latest": "110",
       "prev0": "109",
       "prev1": "107",
-      "fallbackTag": "v3.8",
+      "fallbackTag": "v3.8.1",
       "deprecated": false
     },
     "SRA": {
