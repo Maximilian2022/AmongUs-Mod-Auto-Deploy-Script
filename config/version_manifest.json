@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T01:40:20Z",
+  "updatedAt": "2026-12-12T05:34:56Z",
   "amongUs": {
     "latest": {
       "major": "v19",
@@ -90,7 +90,7 @@
       "latest": "110",
       "prev0": "109",
       "prev1": "107",
-      "fallbackTag": "v3.8.2.3",
+      "fallbackTag": "v3.8.2.4",
       "deprecated": false
     },
     "SRA": {
